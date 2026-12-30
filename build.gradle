@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' version '8.5.2' }
+android {
+  namespace 'com.mod.bank'
+  compileSdk 34
+  defaultConfig { applicationId 'com.mod.bank'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+  sourceSets { main { manifest.srcFile 'AndroidManifest.xml'; java.srcDirs=['src']; jniLibs.srcDirs=['jni'] } }
+  packaging { jniLibs { useLegacyPackaging true } }
+}
